@@ -1,0 +1,25 @@
+# Install everything with:  pip install -r requirements.txt
+# Or install only what a specific project needs (see each project's source header).
+# Projects not listed here use only the Python standard library.
+
+# currency-converter, web-crawler
+requests>=2.31.0
+
+# web-crawler
+beautifulsoup4>=4.12.0
+
+# data-dashboard
+pandas>=2.0.0
+matplotlib>=3.7.0
+
+# twitter-bot
+tweepy>=4.14.0
+
+# instagram-automation
+instagrapi>=2.0.0
+
+# whatsapp-automation
+pywhatkit>=5.4
+
+# youtube-downloader
+yt-dlp>=2024.1.0
